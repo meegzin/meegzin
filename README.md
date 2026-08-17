@@ -6,5 +6,7 @@ Desenvolvedor Full Stack retornando a área de tecnologia após experiência com
 React, Node, Typescript.
 
 📫 Contato
+
 linkedin.com/in/igor-melcop-4b3527212
+
 imelcopr12@gmail.com
